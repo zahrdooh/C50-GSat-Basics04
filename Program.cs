@@ -11,7 +11,7 @@
 
             #endregion
 
-            #region question1
+            #region question2
             int[,] shelfCopies =
 {
                       { 3, 5 },
